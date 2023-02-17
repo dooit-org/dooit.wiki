@@ -1,12 +1,16 @@
 # Welcome to the dooit wiki!
 
+```
 Note: ChatGPT played a huge role in generating this XD
+```
+
+***
 
 ### What is dooit?
 Dooit is a powerful TUI-based to-do manager that aims to provide a web-like experience within your terminal. With Dooit, you can quickly and easily manage your to-do list, including adding, removing, and editing tasks. The interface is designed to be user-friendly, with a modern and intuitive design that lets you organize your tasks into different categories, assign due dates and priorities, and set reminders to keep you on track. Dooit is built with efficiency in mind, so you can access and manage your to-do list with minimal effort, all within the convenience of your terminal. Whether you're a developer, a student, or anyone looking to stay organized, Dooit is the perfect tool for managing your tasks and increasing your productivity.
 
 ### Why dooit instead of other applications out there?
-If you're someone who spends a lot of time in the terminal, or simply prefer a more streamlined approach to task management, Dooit could be the perfect tool for you.
+If you're someone who spends a lot of time in the terminal or simply prefers a more streamlined approach to task management, Dooit could be the perfect tool for you.
 
 ### Why not use ORG mode?
 Org mode in Emacs is a very powerful and flexible tool that allows you to do much more than just manage your to-do list. It can be used for outlining, note-taking, and project planning, among other things. Org mode also has a steep learning curve and requires some familiarity with Emacs and its commands.

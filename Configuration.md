@@ -1,5 +1,3 @@
-# Configuration
-
 The config location should be present in you local config dir
 Run this command to print the directory:
 

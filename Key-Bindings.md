@@ -42,6 +42,7 @@ keybindings = {
     "edit effort": "e",
     "edit recurrence": "r",
 }
+```
 
 You can either use a string or a list of strings\
 The list means that the command will execute if any of the keybindings inside of the list is triggered
@@ -49,5 +50,3 @@ The list means that the command will execute if any of the keybindings inside of
 :warning: Please don't use a keybind in a function that is a prefix of some other command
 For example, if you are using the `j` key as a key to move down, then don't use `jk` as a key to go back to normal mode \
 because then the `j` key will not be recognized as there is no timeout function built into dooit. It can be implemented in the future tho :)
-
-```

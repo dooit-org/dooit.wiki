@@ -146,7 +146,7 @@ EMPTY_TODO = [
 ```
 
 ## BAR
-More about this in [BAR]()
+More about this in [BAR](https://github.com/kraanzu/dooit/wiki/Status-Bar)
 
 ## KEYBINDINGS
-More about this in [KEYBINDINGS]()
+More about this in [KEYBINDINGS](https://github.com/kraanzu/dooit/wiki/Key-Bindings)

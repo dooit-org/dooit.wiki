@@ -27,3 +27,27 @@ add_workspace() -> Workspace
 # Adds a child workspace and returns the object
 ```
 
+***
+
+## Result Class
+Ok so before diving into `Workspace` and `Todo` class, I need you to meet `Result` class which gets returned if you make changes to `Workspace` and `Todo` class
+
+### Variables
+```python
+ok: bool # if the operation was successful
+cancel_op: bool # if the operation was not okay and you want to remove the node
+message: str | None # Any additional messages
+```
+
+
+***
+
+## Workspace class
+Workspace class is, to put simply, a class with it's own sets of todos and child workspaces which it manages
+
+### Variables
+```python
+description: str # The description of the workspace
+workspaces: List[Workspace] # List of child workspaces
+todos: List[Todo] # List of todos
+```

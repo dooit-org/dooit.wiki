@@ -5,8 +5,6 @@ Run this command to print the directory:
 python -c "import appdirs; print(appdirs.user_config_dir('dooit'))"
 ```
 
-## Sections
-
 :warning: For rendering colored/styled texts have a look at [Markup Syntax](https://rich.readthedocs.io/en/stable/markup.html?highlight=from_markup#markup-api) and [Text Class](https://rich.readthedocs.io/en/stable/text.html)
 
 :warning: The default colors are used as nord colors and not ansi colors due to [this reason](https://github.com/Textualize/textual/blob/main/FAQ.md#why-doesn't-textual-support-ansi-themes)

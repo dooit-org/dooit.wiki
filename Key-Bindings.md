@@ -24,7 +24,7 @@ Use: `"<ctrl+k>s"`
 - You want keybinding to be first `ctrl+k` and then `ctrl+s`\
 Use: `"<ctrl+k><ctrl+s>"`
 
-# Setup keybinds in config file:
+# Keybinds in config file
 If you go into the help menu of the app you can see three columns:
 
 ![image](https://user-images.githubusercontent.com/97718086/219879585-504bf94a-7d51-4f91-b10b-922b44d69263.png)

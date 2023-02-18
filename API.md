@@ -4,7 +4,7 @@
 ***
 
 
-## Manager Class
+## Manager _(class)_
 The Manager class is responsible for managing the top level of the Dooit application. This includes reading and writing to-do data to a storage location, as well as providing high-level operations for managing the application's workspaces.
 
 You can get the storage location by using this command:
@@ -29,7 +29,7 @@ add_workspace() -> Workspace
 
 ***
 
-## Result Class
+## Result _(class)_
 Ok so before diving into `Workspace` and `Todo` class, I need you to meet `Result` class which gets returned if you make changes to `Workspace` and `Todo` class
 
 ### Variables
@@ -42,7 +42,7 @@ message: str | None # Any additional messages
 
 ***
 
-## Workspace class
+## Workspace _(class)_
 Workspace class is, to put simply, a class with it's own sets of todos and child workspaces which it manages
 
 ### Variables
@@ -50,4 +50,20 @@ Workspace class is, to put simply, a class with it's own sets of todos and child
 description: str # The description of the workspace
 workspaces: List[Workspace] # List of child workspaces
 todos: List[Todo] # List of todos
+```
+
+### Functions
+```python
+```
+
+***
+
+## Todo _(class)_
+
+### Variables
+```python
+```
+
+### Functions
+```python
 ```

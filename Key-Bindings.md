@@ -45,7 +45,7 @@ keybindings = {
 ```
 
 ```
-You can either use a string or a list of strings\
+You can either use a string or a list of strings
 The list means that the command will execute if any of the keybindings inside of the list is triggered
 ```
 

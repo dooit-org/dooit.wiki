@@ -27,7 +27,7 @@ Use: `"<ctrl+k><ctrl+s>"`
 # Setup keybinds in config file:
 If you go into the help menu of the app you can see three columns:
 
-![image](https://user-images.githubusercontent.com/97718086/219879187-91334f2c-b524-4708-a440-4c516d207951.png)
+![image](https://user-images.githubusercontent.com/97718086/219879585-504bf94a-7d51-4f91-b10b-922b44d69263.png)
 
 The marked columns have the command name to attach these keys to :)
 You can set these in the config file. Example:

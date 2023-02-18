@@ -15,6 +15,7 @@ python -c "import appdirs; print(appdirs.user_config_dir('dooit'))"
 ### Colors
 
 
+
 These are just color global variables you can set!
 For example:
 
@@ -48,6 +49,41 @@ BORDER_DIM is the color for unfocused pane of the app (between todos and workspa
 BORDER_LIT is same, but for the focused pane
 
 ## Dashboard
-The dashboard variable is a list of TextTypes (str or rich's [Text](https://rich.readthedocs.io/en/stable/text.html)) that can be rendered as a dashboard!
+The dashboard variable is a list of TextTypes (str or rich's [Text](https://rich.readthedocs.io/en/stable/text.html)) that can be rendered as a dashboard!\
 You can also include a list inside list to maintain the same alignment for different lines
 
+For example:
+```python
+ART = some_ascii_art
+QOUTE = some_qoute
+STATS = [
+     f"Completed: {completed}",
+     f"Pending: {pending}",
+     f"Overdue: {overdue}",
+]
+PAD = " "
+DASHBOARD = [ART, QOUTE, PAD, STATS]
+```
+
+Everything is rendered with center alignment independent of other items \
+but putting them in an array will try to make them all align same
+For example:
+
+With alignment:
+
+![image](https://user-images.githubusercontent.com/97718086/219868544-4756585c-fbe2-42be-a1d0-89c19f54b587.png)
+
+Without alignment:
+
+![image](https://user-images.githubusercontent.com/97718086/219868554-ba1c5a5e-1039-47f9-8ba8-c1805cce0fd3.png)
+
+
+***
+
+## Workspace
+
+## TODOS
+
+## BAR
+
+## KEYBINDINGS

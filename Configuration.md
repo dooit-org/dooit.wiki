@@ -12,9 +12,8 @@ python -c "import appdirs; print(appdirs.user_config_dir('dooit'))"
 :warning: For rendering colored/styled texts have a look at [Markup Syntax](https://rich.readthedocs.io/en/stable/markup.html?highlight=from_markup#markup-api) and [Text Class](https://rich.readthedocs.io/en/stable/text.html)
 
 :warning: The default colors are used as nord colors and not ansi colors due to [this reason](https://github.com/Textualize/textual/blob/main/FAQ.md#why-doesn't-textual-support-ansi-themes)
-### Colors
 
-
+## COLORS
 
 These are just color global variables you can set!
 For example:
@@ -35,7 +34,7 @@ orange = "#d08770"
 Colors red, yellow and green are used in the app\
 The others can be used in other config options as desired :D
 
-## General settings
+## GENERAL
 
 These are some basic global settings for the app
 ```python
@@ -48,7 +47,7 @@ BACKGROUND decides the background of the app
 BORDER_DIM is the color for unfocused pane of the app (between todos and workspaces)
 BORDER_LIT is same, but for the focused pane
 
-## Dashboard
+## DASHBOARD
 The dashboard variable is a list of TextTypes (str or rich's [Text](https://rich.readthedocs.io/en/stable/text.html)) that can be rendered as a dashboard!\
 You can also include a list inside list to maintain the same alignment for different lines
 
@@ -80,7 +79,7 @@ Without alignment:
 
 ***
 
-## Workspace
+## WORKSPACE
 
 ## TODOS
 

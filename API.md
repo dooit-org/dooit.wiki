@@ -1,9 +1,3 @@
-# Dooit's API
-
-
-***
-
-
 ## Manager _(class)_
 The Manager class is responsible for managing the top level of the Dooit application. This includes reading and writing to-do data to a storage location, as well as providing high-level operations for managing the application's workspaces.
 
@@ -12,7 +6,7 @@ You can get the storage location by using this command:
 python -c "import appdirs; print(appdirs.user_data_dir('dooit'))"
 ```
 
-### Functions:
+### Manager Methods
 ```python
 # Importing manager class
 from dooit.api import manager
@@ -52,7 +46,7 @@ workspaces: List[Workspace] # List of child workspaces
 todos: List[Todo] # List of todos
 ```
 
-### Functions
+### Workspace Methods
 ```python
 ```
 
@@ -64,6 +58,6 @@ todos: List[Todo] # List of todos
 ```python
 ```
 
-### Functions
+### Todo Methods
 ```python
 ```

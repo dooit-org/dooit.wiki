@@ -44,8 +44,10 @@ keybindings = {
 }
 ```
 
+```
 You can either use a string or a list of strings\
 The list means that the command will execute if any of the keybindings inside of the list is triggered
+```
 
 :warning: Please don't use a keybind in a function that is a prefix of some other command
 For example, if you are using the `j` key as a key to move down, then don't use `jk` as a key to go back to normal mode \

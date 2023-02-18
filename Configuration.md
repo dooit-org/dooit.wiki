@@ -133,8 +133,8 @@ TODO = {
     # remaining: Todos remaining
     # done     : Todos done 
     # total    : Total todos
-    "children_hint": f({done}/{total})"
-    "children_hint": f"{remaining}",  
+    "children_hint": "({done}/{total})"
+    "children_hint": "{remaining}",  
 }
 
 EMPTY_TODO = [

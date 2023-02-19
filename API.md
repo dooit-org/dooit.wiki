@@ -23,19 +23,6 @@ add_workspace() -> Workspace
 
 ***
 
-## Result _(class)_
-Ok so before diving into `Workspace` and `Todo` class, I need you to meet `Result` class which gets returned if you make changes to `Workspace` and `Todo` class
-
-### Variables
-```python
-ok: bool # if the operation was successful
-cancel_op: bool # if the operation was not okay and you want to remove the node
-message: str | None # Any additional messages
-```
-
-
-***
-
 ## Workspace _(class)_
 Workspace class is, to put simply, a class with it's own sets of todos and child workspaces which it manages
 
@@ -57,6 +44,8 @@ add_workspace(index: int = 0)
 add_todo() -> Todo:
 # Adds a todo to the workspace and returns it
 ```
+
+# ... more below
 ***
 
 ## Todo _(class)_
@@ -90,4 +79,17 @@ increase_urgency() -> None
 
 decrease_urgency() -> None
 # decreases the urgency by 1. The Minimum value is 1 
+```
+# ... more below
+
+***
+
+## Result _(class)_
+Now that we know some basic methods of `Workspace` and `Todo` class, I need you to meet `Result` class which gets returned if you make changes to `Workspace` and `Todo` class
+
+### Variables
+```python
+ok: bool # if the operation was successful
+cancel_op: bool # if the operation was not okay and you want to remove the node
+message: str | None # Any additional messages
 ```

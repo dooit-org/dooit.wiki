@@ -43,9 +43,10 @@ add_workspace(index: int = 0)
 
 add_todo() -> Todo:
 # Adds a todo to the workspace and returns it
-```
 
 # ... more below
+```
+
 ***
 
 ## Todo _(class)_
@@ -79,8 +80,9 @@ increase_urgency() -> None
 
 decrease_urgency() -> None
 # decreases the urgency by 1. The Minimum value is 1 
-```
+
 # ... more below
+```
 
 ***
 

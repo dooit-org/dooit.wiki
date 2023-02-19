@@ -4,7 +4,7 @@
 
 
 ```
-Note: ChatGPT played a huge role in generating this XD
+Note: ChatGPT played a huge role in generating this xD
 ```
 
 ***

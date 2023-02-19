@@ -87,11 +87,40 @@ decrease_urgency() -> None
 ***
 
 ## Result _(class)_
-Now that we know some basic methods of `Workspace` and `Todo` class, I need you to meet `Result` class which gets returned if you make changes to `Workspace` and `Todo` class
+Now that we know some basic methods of the `Workspace` and `Todo` classes, I need you to meet the `Result` class which gets returned if you make changes to the `Workspace` and `Todo` class
 
 ### Variables
 ```python
 ok: bool # if the operation was successful
-cancel_op: bool # if the operation was not okay and you want to remove the node
+cancel_op: bool # if true, the operation was not okay and the node will be removed 
 message: str | None # Any additional messages
 ```
+
+## More common methods for `Workspace` and `Todo` classes:
+
+```python
+shift_up() -> None
+# shifts item up in the list if possible
+
+shift_down() -> None:
+# shifts item down in the list if possible
+
+prev_sibling() -> Optional[T] # T can be either workspace/todo
+# returns previous/upper sibling if there is one else none
+
+next_sibling() -> Optional[T] # T can be either workspace/todo
+# returns next/lower sibling if there is one else none
+
+drop() -> None
+# removes/delete the current item
+
+sort(attr: str) -> None
+# sorts the sibling with the given attr
+# You can get the sortable keys of a model with its variable `sortable_fields`
+# Actually you can just use any variable except `tags` in todo because idk if todos can be sorted based on their tags :)
+# feel free to open a PR if you think there could be good implementation
+
+edit(key: str, value: str) -> Result
+# Edits the given attribute (key) to new value (value) and returns a Result class
+# Edits can fail due to several reasons such as duplicate description, wrong date format, etc 
+``` 

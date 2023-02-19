@@ -78,6 +78,10 @@ todos: List[Todo] # List of child todos
 add_sibling() -> Todo:
 # Adds a sibling todo and returns it
 
+add_todo(index: int = 0, inherit: bool = False)
+# Add a child todo in the preferred index
+# pass inherit=True if you want to copy the parent's vars values (except the description)
+
 toggle_complete() ->  bool
 # Toggles the todo between complete/incomplete and returns True if marked as completed
 

@@ -51,6 +51,9 @@ todos: List[Todo] # List of todos
 add_sibling() -> Workspace
 # Adds a sibling to the workspace and returns it
 
+add_workspace(index: int = 0)
+# Adds a child workspace with the given index (defaults to first child)
+
 add_todo() -> Todo:
 # Adds a todo to the workspace and returns it
 ```
@@ -72,4 +75,15 @@ todos: List[Todo] # List of child todos
 
 ### Todo Methods
 ```python
+add_sibling() -> Todo:
+# Adds a sibling todo and returns it
+
+toggle_complete() ->  bool
+# Toggles the todo between complete/incomplete and returns True if marked as completed
+
+increase_urgency() -> None
+# increases the urgency by 1. The maximum value is 4
+
+decrease_urgency() -> None
+# decreases the urgency by 1. The Minimum value is 1 
 ```

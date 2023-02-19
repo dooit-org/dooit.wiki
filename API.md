@@ -48,14 +48,26 @@ todos: List[Todo] # List of todos
 
 ### Workspace Methods
 ```python
-```
+add_sibling() -> Workspace
+# Adds a sibling to the workspace and returns it
 
+add_todo() -> Todo:
+# Adds a todo to the workspace and returns it
+```
 ***
 
 ## Todo _(class)_
 
 ### Variables
 ```python
+description: str # the description of todo
+effort: str # effort of todo
+urgency: str # 1,2,3, or 4
+recurrence: str # in the format <number><m/h/d/w>
+due: str # date in format "{day} {Month} {hours:min}"
+status: str # PENDING, OVERDUE, or COMPLETED
+tags: str # A comma-separated string of tags
+todos: List[Todo] # List of child todos
 ```
 
 ### Todo Methods

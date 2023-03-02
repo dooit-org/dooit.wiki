@@ -1,7 +1,5 @@
 # Welcome to the dooit wiki!
 
-:warning: This wiki is for dooit v1.0[unreleased]
-
 
 ```
 Note: ChatGPT played a huge role in generating this xD

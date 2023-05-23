@@ -10,6 +10,12 @@ Note: ChatGPT played a huge role in generating this xD
 ### What is dooit?
 Dooit is a powerful TUI-based to-do manager that aims to provide a web-like experience within your terminal. With Dooit, you can quickly and easily manage your to-do list, including adding, removing, and editing tasks. The interface is designed to be user-friendly, with a modern and intuitive design that lets you organize your tasks into different categories, assign due dates and priorities, and set reminders to keep you on track. Dooit is built with efficiency in mind, so you can access and manage your to-do list with minimal effort, all within the convenience of your terminal. Whether you're a developer, a student, or anyone looking to stay organized, Dooit is the perfect tool for managing your tasks and increasing your productivity.
 
+Dooit stores the todo data at `$LOCAL_DIR/dooit`. You can also use this quick python snippet to get the path of the file:
+
+```sh
+python -c "import appdirs; print(appdirs.user_data_dir('dooit'))"
+```
+
 ### Why dooit instead of other applications out there?
 If you're someone who spends a lot of time in the terminal or simply prefers a more streamlined approach to task management, Dooit could be the perfect tool for you.
 

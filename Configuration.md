@@ -34,34 +34,44 @@ The others can be used in other config options as desired :D
 
 These are some basic global settings for the app
 ```python
-BACKGROUND = black
-BORDER_DIM = white
-BORDER_LIT = cyan
-```
+BACKGROUND = black # background color of the app
+BAR_BACKGROUND = black # background color of bar
+WORKSPACES_BACKGROUND = black # background color for workspaces pane
+TODOS_BACKGROUND = black # background color for todos pane
+BORDER_DIM = grey + " 50%" # color for non-focused pane
+BORDER_LIT = blue # color for focused pane
 
-BACKGROUND decides the background of the app
-BORDER_DIM is the color for unfocused pane of the app (between todos and workspaces)
-BORDER_LIT is same, but for the focused pane
+# A comma-separated color tuple for foreground and background colors for title of un-focused pane
+# It can be a single string as well, it will then use the `BORDER_DIM` as bg color
+BORDER_TITLE_DIM = grey, dark_black 
+
+# Same as above for focused pane
+BORDER_TITLE_LIT = white, blue
+
+SEARCH_COLOR = red # highlight color when searching
+YANK_COLOR = blue # a color flash for yanking a todo/workspace/description
+SAVE_ON_ESCAPE = False # whether to cancel the todo or save it when esc is pressed. `False` means cancel
+```
 
 ## DASHBOARD
 The dashboard variable is a list of TextTypes (str or rich's [Text](https://rich.readthedocs.io/en/stable/text.html)) that can be rendered as a dashboard!\
-You can also include a list inside list to maintain the same alignment for different lines
+You can also include a list inside the list to maintain the exact alignment for different lines
 
 For example:
 ```python
 ART = some_ascii_art
-QOUTE = some_qoute
+QUOTE = "Gotta do stuff !!!"
 STATS = [
      f"Completed: {completed}",
      f"Pending: {pending}",
      f"Overdue: {overdue}",
 ]
 PAD = " "
-DASHBOARD = [ART, QOUTE, PAD, STATS]
+DASHBOARD = [ART, QUOTE, PAD, STATS]
 ```
 
 Everything is rendered with center alignment independent of other items \
-but putting them in an array will try to make them all align same
+but putting them in an array will try to make them all align the same
 For example:
 
 With alignment:
@@ -84,19 +94,17 @@ EMPTY_WORKSPACE = [
 ] # Message to show when there are no workspaces, it's a list of renderable and works just like DASHBOARD 
 
 WORKSPACE =  {
-    "dim": grey, # style/color for unfocused items
-    "highlight": white, # style/color for a focused item when not editing
     "editing": cyan, # style/color for a focused item when editing
     "pointer": "> ", # A pointer to show the cursor position
 
-     # text to show if there are children workspaces
-     # You can use some vars for hint
+     # Text to show if there are children's workspaces
+     # You can use some vars for a hint
      # VARS
-     # count: number of children inside workspace 
+     # count: number of children inside the workspace 
      # You can use this in 2 different ways
-     # Example 1: This will indicate that the workspaces has additional child workspaces
+     # Example 1: This will indicate that the workspaces have additional child workspaces
      "children_hint": "+",
-     # Example 2: This will indicate the presence of children along with count
+     # Example 2: This will indicate the presence of children along with a count
      "children_hint": "+{count}", 
 }
 ```
@@ -107,9 +115,7 @@ WORKSPACE =  {
 ```python
 COLUMN_ORDER = ["description", "due", "urgency"]  # order of columns for todo pane
 TODO = {
-    "color_todos": False, # this will color the todos based on their status (overdue: red, pending: yellow, done:green)
-    "dim": grey, # style/color for unfocused todo
-    "highlight": white, # style/color for focused todo when not editing
+    "color_todos": False, # this will color the todos based on their status (overdue: red, pending: yellow, done: green)
     "editing": cyan, # style/color for focused todo when not editing
     "pointer": "> ", # cursor pointer
     "due_icon": "🕑", # icon to use for due
@@ -117,8 +123,6 @@ TODO = {
     "effort_color": yellow, # color to use for effort
     "recurrence_icon": " ⟲ ", # icon to use for recurrence
     "recurrence_color": blue, # color to use for recurrence
-    "tags_icon": "🖈 ", # icon to use for tags
-    "tags_seperator": "icon",  # seperator for multiple tags (Options: icon, pipe, comma)
     "tags_color": red, # color for tags
     "completed_icon": "✓ ", # icon for completed todo
     "pending_icon": "● ", # icon for pending todo
@@ -141,7 +145,7 @@ EMPTY_TODO = [
     "🤘",
     "Wow so Empty!?",
     "Add some todos to get started!",
-] # Message to show when there are no todos. The list work just like dashbord's list
+] # Message to show when there are no todos. The list works just like dashboard's list
 
 ```
 

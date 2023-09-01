@@ -49,7 +49,7 @@ However, in the third case, the bar will call the function every X seconds (wher
 
 ### Function parameters
 In the example, you can see that the user-defined functions have parameters that are different in each function\
-and it might be confusing how that works which you can find [here](https://stackoverflow.com/questions/218616/how-to-get-method-parameter-names)
+and it might be confusing how that works which you can find [here](https://stackoverflow.com/a/218709)
 
 Currently, you can have these vars as params:
 

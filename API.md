@@ -59,7 +59,7 @@ urgency: str # 1,2,3, or 4
 recurrence: str # in the format <number><m/h/d/w>
 due: str # date in format "{day} {Month} {hours:min}"
 status: str # PENDING, OVERDUE, or COMPLETED
-tags: str # A comma-separated string of tags
+tags: List[str] # A list of tags associated with the todo
 todos: List[Todo] # List of child todos
 ```
 
@@ -80,6 +80,21 @@ increase_urgency() -> None
 
 decrease_urgency() -> None
 # decreases the urgency by 1. The Minimum value is 1 
+
+has_due_date(self) -> bool:
+# returns if todo has a due date
+
+is_due_today(self) -> bool:
+# returns if the todo is due today
+
+is_completed(self) -> bool:
+# returns if the todo is completed
+
+is_pending(self) -> bool:
+# returns if the todo is pending
+
+is_overdue(self) -> bool:
+# returns if the todo is overdue
 
 # ... more below
 ```
@@ -118,9 +133,9 @@ sort(attr: str) -> None
 # sorts the sibling with the given attr
 # You can get the sortable keys of a model with its variable `sortable_fields`
 # Actually you can just use any variable except `tags` in todo because idk if todos can be sorted based on their tags :)
-# feel free to open a PR if you think there could be good implementation
+# Feel free to open a PR if you think there could be good implementation
 
 edit(key: str, value: str) -> Result
-# Edits the given attribute (key) to new value (value) and returns a Result class
+# Edits the given attribute (key) to a new value (value) and returns a Result class
 # Edits can fail due to several reasons such as duplicate description, wrong date format, etc 
 ``` 

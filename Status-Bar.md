@@ -4,7 +4,7 @@ The bar contains three areas:
 
 ```
 +-------------------------------------------------+
-| A |                   B                     | C |
+| A |                                         | C |
 +-------------------------------------------------+
 ```
 
@@ -24,9 +24,8 @@ def get_clock() -> Text:
 
 
 bar = {
-    "A": [get_status],
-    "B": [get_message],
-    "C": [get_clock, "<my_username>"],
+    "A": [(get_status, 0.1)],
+    "C": [(get_clock, 1), "<my_username>"],
 }
 
 ```
@@ -35,8 +34,18 @@ As you can see, the `bar` is a dictionary with 3 key values\
 You can leave a key if you are happy with the default implementation :)
 
 ### How it works
-Each key has a list that can either contain a function or a simple static value that gets converted to a string! \
-Each function will be called every 1 second to update its value
+The sections are a list, and within that list, the items can be of the following type:
+1. string
+2. function
+3. tuple[func, float]
+
+if you use a string or just a function, the value/result will be calculated once which will be shown in the bar
+However, in the third case, the bar will call the function every X seconds (where X is the float parameter) and the value will refresh
+
+> **NOTE:** \
+> This might be a dump implementation or whatever, I thought currently it might be the best way to implement this stuff. \
+> Feel free to open an enhancement issue if you have better ideas!
+
 
 ### Function parameters
 In the example, you can see that the user-defined functions have parameters that are different in each function\
@@ -47,6 +56,6 @@ Currently, you can have these vars as params:
 | Variable         | Description                                                            |
 |------------------|:-----------------------------------------------------------------------|
 | status           | current mode of the app (NORMAL, INSERT, DATE, SEARCH, SORT, K PENDING)|
-| message          | If there is any message that is being emitted in the bar               |
+| manager          | The manager class object from dooit API                                |
 
 More vars will be added to dooit in the future!

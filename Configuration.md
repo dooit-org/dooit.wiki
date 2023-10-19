@@ -54,7 +54,9 @@ SAVE_ON_ESCAPE = False # whether to cancel the todo or save it when esc is press
 USE_DATE_FIRST = True # whether to use dd-mm or mm-dd. True means day first
 
 # This defines how the date is referenced in the Due Column
-DATE_FORMAT = "%d %h" # See here: https://strftime.org/
+# See here: https://strftime.org/
+DATE_FORMAT = "%d %h"
+TIME_FORMAT = "%H:%M" # use this format for time if time is non zero
 
 ```
 

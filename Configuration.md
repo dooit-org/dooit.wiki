@@ -112,7 +112,9 @@ WORKSPACE =  {
      # Example 1: This will indicate that the workspaces have additional child workspaces
      "children_hint": "+",
      # Example 2: This will indicate the presence of children along with a count
-     "children_hint": "+{count}", 
+     "children_hint": "+{count}",
+
+     "start_expanded": False, # Develop Branch: On startup expand all workspaces with child workspaces
 }
 ```
 
@@ -134,10 +136,19 @@ TODO = {
     "completed_icon": "✓ ", # icon for completed todo
     "pending_icon": "● ", # icon for pending todo
     "overdue_icon": "! ", # icon for overdue todo
+
     "urgency1_icon": "🅐", # icon for urgency 1 (lowest)
     "urgency2_icon": "🅑", 
     "urgency3_icon": "🅒",
     "urgency4_icon": "🅓",
+
+    # Develop Branch: Change the color of each urgency
+    "urgency1_color": "green",
+    "urgency2_color": "yellow",
+    "urgency3_color": "orange",
+    "urgency4_color": "red",
+
+    "initial_urgency": 1,  # Develop Branch: Create new todos with this urgency
     
     # See workspace children hint for details
     # VARS
@@ -146,6 +157,8 @@ TODO = {
     # total    : Total todos
     "children_hint": "({done}/{total})"
     "children_hint": "{remaining}",  
+
+    "start_expanded": False,  # Develop Branch: On startup expand all todos with child todos
 }
 
 EMPTY_TODO = [
